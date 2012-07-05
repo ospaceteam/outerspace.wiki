@@ -1,6 +1,3 @@
-VIP Features
-============
-
 This is list of possible VIP Features that are being considered for implementation:
 
 * client side data are synchronized with the server so it's easy to play from multiple clients
