@@ -1,1 +1,0 @@
-![All races technology tree for version 0.5.73](https://github.com/ospaceteam/outerspace/releases/download/0.5.73/techtree.png)
