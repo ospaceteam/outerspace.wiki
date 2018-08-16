@@ -1,9 +1,0 @@
-This is list of possible VIP Features that are being considered for implementation:
-
-* client side data are synchronized with the server so it's easy to play from multiple clients
-* player can start one customized galaxy for up to 10 players and invite others
-* custom badge (possibility to upload an avatar into profile)
-* incoming fleet alerts (e-mail/tweet/jabber message when new fleet appears on the radar)
-* web based client for basic game management
-* iOS/Android client for basic game management
-* access to better help?
